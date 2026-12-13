@@ -1,0 +1,66 @@
+/* BookDoctorPage.module.css */
+.bookingGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.secTitle { font-size: 16px; color: #0f172a; margin-bottom: 18px; }
+
+.doctorCard {
+  display: flex; align-items: center; gap: 16px; padding: 16px; border-radius: 12px;
+  border: 1.5px solid #e2e8f0; cursor: pointer; transition: all 0.2s; margin-bottom: 10px;
+}
+.doctorCard:hover { border-color: #1a56db; background: #f0f4ff; }
+.selectedDoctor { border-color: #1a56db; background: #f0f4ff; }
+.docAvatar {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: linear-gradient(135deg,#7c3aed,#a855f7);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Sora',sans-serif; font-weight: 700; font-size: 20px; color: white; flex-shrink: 0;
+}
+.docInfo { flex: 1; }
+.docName { font-size: 15px; font-weight: 700; color: #0f172a; margin-bottom: 2px; }
+.docSpec { font-size: 13px; color: #1a56db; }
+.docExp { font-size: 12px; color: #94a3b8; margin-top: 2px; }
+.selectedCheck { color: #10b981; font-weight: 700; font-size: 18px; }
+
+.typeGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+.typeCard {
+  display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 10px;
+  border: 1.5px solid #e2e8f0; cursor: pointer; transition: all 0.2s; font-size: 14px;
+}
+.typeCard span { font-size: 24px; }
+.typeCard b { display: block; color: #0f172a; }
+.typeCard p { font-size: 12px; color: #64748b; margin-top: 2px; }
+.typeCard:hover { border-color: #1a56db; }
+.selectedType { border-color: #1a56db; background: #f0f4ff; }
+
+.platformLabel { font-size: 13px; color: #64748b; margin-bottom: 10px; }
+.platformGrid { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.platformCard {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 10px;
+  border: 1.5px solid #e2e8f0; cursor: pointer; transition: all 0.2s; font-size: 13px; position: relative;
+}
+.platformCard span:first-child { font-size: 22px; }
+.platformCard b { display: block; color: #0f172a; font-size: 14px; }
+.platformCard p { font-size: 12px; color: #64748b; }
+.platformCard:hover { border-color: #1a56db; background: #f8fafc; }
+.selectedPlatform { border-color: #1a56db; background: #f0f4ff; }
+.check { position: absolute; right: 14px; color: #10b981; font-weight: 700; }
+
+.slotsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.slotBtn {
+  padding: 10px 8px; border-radius: 8px; border: 1.5px solid #e2e8f0;
+  background: white; font-size: 13px; color: #475569; cursor: pointer;
+  transition: all 0.2s; font-family: 'DM Sans', sans-serif; font-weight: 500;
+}
+.slotBtn:hover { border-color: #1a56db; color: #1a56db; background: #f0f4ff; }
+.selectedSlot { border-color: #1a56db; background: #1a56db; color: white; }
+
+.loadingSlots { display: flex; align-items: center; gap: 10px; color: #64748b; font-size: 14px; padding: 10px 0; }
+.noSlots { font-size: 13px; color: #94a3b8; padding: 10px 0; }
+
+.summaryCard { background: white; border-radius: 14px; padding: 24px; border: 1px solid #e2e8f0; }
+.sumRows { display: flex; flex-direction: column; gap: 0; }
+.sumRow { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; color: #64748b; }
+.sumRow:last-child { border-bottom: none; }
+.sumRow b { color: #0f172a; }
+
+.empty { padding: 20px; text-align: center; color: #94a3b8; }
+@media(max-width:900px) { .bookingGrid { grid-template-columns: 1fr; } }

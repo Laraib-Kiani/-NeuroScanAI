@@ -1,0 +1,86 @@
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  background: #0f172a;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  position: fixed;
+  left: 0; top: 0; bottom: 0;
+  z-index: 50;
+  overflow: hidden;
+}
+.collapsed { width: 72px; }
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.07);
+}
+.logo { display: flex; align-items: center; gap: 10px; overflow: hidden; }
+.logoEmoji { font-size: 26px; flex-shrink: 0; }
+.logoText { font-family: 'Sora', sans-serif; font-size: 17px; color: white; white-space: nowrap; }
+.logoText b { color: #60a5fa; }
+.collapseBtn {
+  background: rgba(255,255,255,0.07);
+  border: none; color: #94a3b8;
+  width: 28px; height: 28px; border-radius: 6px;
+  cursor: pointer; font-size: 14px;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.2s; flex-shrink: 0;
+}
+.collapseBtn:hover { background: rgba(255,255,255,0.12); color: white; }
+
+.userCard {
+  display: flex; align-items: center; gap: 12px;
+  padding: 16px; margin: 12px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.userAvatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, #1a56db, #0ea5e9);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Sora', sans-serif; font-weight: 700; font-size: 16px;
+  color: white; flex-shrink: 0;
+}
+.userInfo { overflow: hidden; }
+.userName { font-size: 13px; font-weight: 600; color: white; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.userRole { font-size: 11px; margin-top: 2px; padding: 2px 8px; border-radius: 100px; display: inline-block; }
+.doctorRole { background: rgba(139,92,246,0.2); color: #c4b5fd; }
+.patientRole { background: rgba(26,86,219,0.2); color: #93c5fd; }
+
+.menu {
+  flex: 1; padding: 8px;
+  display: flex; flex-direction: column; gap: 2px;
+  overflow-y: auto; overflow-x: hidden;
+}
+.menuItem {
+  display: flex; align-items: center; gap: 12px;
+  padding: 11px 12px; border-radius: 10px;
+  color: #94a3b8; text-decoration: none;
+  font-size: 14px; font-weight: 500;
+  transition: all 0.2s; white-space: nowrap;
+}
+.menuItem:hover { background: rgba(255,255,255,0.07); color: white; }
+.menuItem.active { background: linear-gradient(135deg, rgba(26,86,219,0.3), rgba(14,165,233,0.2)); color: white; border: 1px solid rgba(26,86,219,0.3); }
+.menuIcon { font-size: 18px; flex-shrink: 0; width: 24px; text-align: center; }
+.menuLabel { flex: 1; }
+
+.sidebarFooter {
+  padding: 12px;
+  border-top: 1px solid rgba(255,255,255,0.07);
+}
+.logoutBtn {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; padding: 11px 12px; border-radius: 10px;
+  background: transparent; border: none;
+  color: #f87171; cursor: pointer; font-size: 14px; font-weight: 500;
+  transition: all 0.2s; white-space: nowrap;
+  font-family: 'DM Sans', sans-serif;
+}
+.logoutBtn:hover { background: rgba(239,68,68,0.1); }
+.logoutBtn span { font-size: 18px; width: 24px; text-align: center; }

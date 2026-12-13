@@ -1,0 +1,41 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Python virtual environment
+venv/
+.venv/
+ml-api/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Build files
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local uploads and private data
+uploads/
+ml-api/uploads/
+*.dcm
+*.nii
+*.nii.gz
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ml-api/models/*.pth

@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  # ── Backend API ──────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: alzheimers-backend
+    ports:
+      - "5000:5000"
+    environment:
+      - NODE_ENV=production
+    env_file:
+      - ./backend/.env
+    depends_on:
+      - ml-api
+    restart: unless-stopped
+    networks:
+      - alzheimers-network
+
+  # ── ML API ───────────────────────────────────
+  ml-api:
+    build:
+      context: ./ml-api
+      dockerfile: Dockerfile
+    container_name: alzheimers-ml-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./ml-api/models:/app/models
+    restart: unless-stopped
+    networks:
+      - alzheimers-network
+
+  # ── Frontend ─────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: alzheimers-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    networks:
+      - alzheimers-network
+
+networks:
+  alzheimers-network:
+    driver: bridge

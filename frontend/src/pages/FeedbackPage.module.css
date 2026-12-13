@@ -1,0 +1,45 @@
+/* FeedbackPage.module.css */
+.feedbackCard {
+  max-width: 580px; margin: 0 auto;
+  background: white; border-radius: 24px; padding: 52px 48px;
+  text-align: center; border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+.feedbackIcon { font-size: 56px; margin-bottom: 16px; animation: float 3s ease-in-out infinite; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+.feedbackCard h2 { font-size: 24px; color: #0f172a; margin-bottom: 8px; }
+.feedbackCard p { font-size: 15px; color: #64748b; margin-bottom: 28px; }
+
+.starRow { display: flex; justify-content: center; gap: 8px; margin-bottom: 12px; }
+.star { background: none; border: none; cursor: pointer; padding: 4px; transition: transform 0.1s; }
+.star:hover { transform: scale(1.15); }
+.star span { font-size: 44px; line-height: 1; }
+.ratingLabel { font-size: 15px; font-weight: 700; color: #f59e0b; margin-bottom: 24px; }
+
+.tagGrid { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 24px; }
+.tag {
+  padding: 7px 16px; border-radius: 100px; border: 1.5px solid #e2e8f0;
+  background: white; font-size: 13px; color: #475569; cursor: pointer;
+  transition: all 0.2s; font-family: 'DM Sans', sans-serif; font-weight: 500;
+}
+.tag:hover { border-color: #1a56db; color: #1a56db; background: #f0f4ff; }
+.tagSelected { border-color: #1a56db; background: #1a56db; color: white; }
+
+.feedbackActions { display: flex; gap: 12px; justify-content: center; }
+
+.successCard {
+  max-width: 520px; margin: 60px auto;
+  background: white; border-radius: 24px; padding: 56px 48px;
+  text-align: center; border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+.successEmoji { font-size: 64px; margin-bottom: 16px; animation: bounce 0.5s ease; }
+@keyframes bounce { 0%,100%{transform:scale(1)} 50%{transform:scale(1.2)} }
+.successCard h2 { font-size: 24px; color: #0f172a; margin-bottom: 10px; }
+.successCard p { font-size: 15px; color: #64748b; margin-bottom: 24px; }
+.ratingDisplay { display: flex; justify-content: center; gap: 4px; margin-bottom: 16px; }
+.commentDisplay {
+  font-size: 14px; color: #475569; font-style: italic;
+  background: #f8fafc; padding: 12px 20px; border-radius: 10px;
+  border-left: 3px solid #1a56db; margin-bottom: 24px; text-align: left;
+}

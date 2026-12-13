@@ -1,0 +1,125 @@
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+.statCard {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s;
+}
+.statCard:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); transform: translateY(-2px); }
+.statIcon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+.statValue { font-family: 'Sora', sans-serif; font-size: 26px; font-weight: 700; color: #0f172a; }
+.statLabel { font-size: 13px; color: #64748b; font-weight: 500; }
+.statSub { font-size: 11px; color: #94a3b8; margin-top: 2px; }
+
+.quickActions { margin-bottom: 28px; }
+.sectionTitle { font-size: 17px; color: #0f172a; margin-bottom: 14px; }
+.actionGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.actionCard {
+  border-radius: 16px; padding: 24px 20px;
+  display: flex; flex-direction: column; gap: 6px;
+  text-decoration: none; color: white;
+  transition: all 0.25s;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+.actionCard:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+.actionIcon { font-size: 28px; margin-bottom: 4px; }
+.actionLabel { font-size: 15px; font-weight: 700; font-family: 'Sora', sans-serif; }
+.actionSub { font-size: 12px; opacity: 0.75; }
+
+.tabBar {
+  display: flex; gap: 4px;
+  background: white; border-radius: 12px;
+  padding: 6px; margin-bottom: 20px;
+  border: 1px solid #e2e8f0; width: fit-content;
+}
+.tab {
+  padding: 8px 18px; border-radius: 8px; border: none;
+  background: transparent; font-family: 'DM Sans', sans-serif;
+  font-size: 13px; font-weight: 500; color: #64748b;
+  cursor: pointer; transition: all 0.2s; text-transform: capitalize;
+}
+.activeTab { background: #1a56db; color: white; }
+
+.cardTitle { font-size: 16px; color: #0f172a; margin-bottom: 20px; }
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.aptRow {
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px 0; border-bottom: 1px solid #f1f5f9;
+}
+.aptRow:last-child { border-bottom: none; }
+.aptAvatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, #1a56db, #0ea5e9);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 16px; color: white; flex-shrink: 0;
+}
+.aptInfo { flex: 1; }
+.aptName { font-size: 14px; font-weight: 600; color: #0f172a; }
+.aptMeta { font-size: 12px; color: #64748b; }
+
+.scanRow {
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px 0; border-bottom: 1px solid #f1f5f9;
+}
+.scanRow:last-child { border-bottom: none; }
+.scanThumb {
+  width: 48px; height: 48px; border-radius: 8px;
+  background: #f1f5f9 center/cover no-repeat; flex-shrink: 0;
+}
+.scanInfo { flex: 1; }
+.scanDate { font-size: 12px; color: #64748b; margin-bottom: 4px; }
+
+.emptyState {
+  display: flex; flex-direction: column; align-items: center;
+  padding: 40px; color: #94a3b8; text-align: center;
+}
+.emptyState span { font-size: 40px; margin-bottom: 12px; }
+.emptyState p { font-size: 14px; }
+
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th { text-align: left; padding: 10px 12px; font-size: 12px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #e2e8f0; }
+.table td { padding: 12px; border-bottom: 1px solid #f1f5f9; color: #0f172a; }
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: #f8fafc; }
+
+.rxGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.rxCard { background: #f8fafc; border-radius: 12px; padding: 18px; border: 1px solid #e2e8f0; }
+.rxHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+.rxDoc { font-size: 13px; font-weight: 600; color: #0f172a; }
+.rxDate { font-size: 11px; color: #94a3b8; }
+.rxDiag { font-size: 13px; color: #475569; margin-bottom: 10px; }
+.rxMeds { display: flex; flex-direction: column; gap: 4px; }
+.rxMed { font-size: 12px; color: #64748b; padding: 4px 8px; background: white; border-radius: 6px; border: 1px solid #e2e8f0; }
+
+.reportRow {
+  display: flex; align-items: center; gap: 20px;
+  padding: 16px 0; border-bottom: 1px solid #f1f5f9;
+}
+.reportRow:last-child { border-bottom: none; }
+.reportImg { width: 64px; height: 64px; border-radius: 10px; background: #f1f5f9 center/cover no-repeat; flex-shrink: 0; }
+.reportInfo { flex: 1; }
+.reportDate { font-size: 13px; color: #64748b; margin-bottom: 4px; }
+.reportStage { font-size: 15px; font-weight: 700; }
+
+.loadingGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.skeletonCard { height: 100px; border-radius: 14px; }
+
+@media (max-width: 1200px) {
+  .statsRow, .actionGrid { grid-template-columns: repeat(2, 1fr); }
+  .rxGrid { grid-template-columns: repeat(2, 1fr); }
+  .twoCol { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .statsRow, .actionGrid, .rxGrid { grid-template-columns: 1fr; }
+}

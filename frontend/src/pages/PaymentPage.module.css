@@ -1,0 +1,50 @@
+.paymentGrid { display: grid; grid-template-columns: 1fr 360px; gap: 24px; }
+.cardTitle { font-size: 18px; color: #0f172a; margin-bottom: 24px; }
+
+.methodTabs { display: flex; gap: 8px; margin-bottom: 28px; flex-wrap: wrap; }
+.methodTab {
+  flex: 1; padding: 12px; border-radius: 10px;
+  border: 1.5px solid #e2e8f0; background: white;
+  font-size: 13px; font-weight: 600; color: #64748b;
+  cursor: pointer; display: flex; align-items: center; gap: 8px;
+  justify-content: center; transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.methodTab:hover { border-color: #1a56db; color: #1a56db; }
+.activeMethod { border-color: #1a56db; color: #1a56db; background: #f0f4ff; }
+
+.methodContent { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+.methodHeader { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 24px; }
+.methodIcon { font-size: 36px; }
+.methodHeader h4 { font-size: 16px; color: #0f172a; margin-bottom: 4px; }
+.methodHeader p { font-size: 13px; color: #64748b; }
+
+.stripeForm { display: flex; flex-direction: column; gap: 16px; }
+.cardElement {
+  padding: 14px 16px; border: 1.5px solid #e2e8f0; border-radius: 10px;
+  background: white; transition: border-color 0.2s;
+}
+.cardElement:focus-within { border-color: #1a56db; }
+.testCard { font-size: 12px; color: #64748b; background: #f8fafc; padding: 10px 14px; border-radius: 8px; border: 1px dashed #cbd5e1; }
+.testCard span { font-weight: 700; color: #1a56db; }
+
+.jazzInfo { margin-bottom: 24px; }
+.jazzRow { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; color: #475569; }
+.jazzRow:last-child { border-bottom: none; }
+
+.demoButtons { display: flex; gap: 12px; }
+
+.sumTitle { font-size: 16px; color: #0f172a; margin-bottom: 20px; }
+.scanPreview { margin-bottom: 16px; text-align: center; }
+.sumMRI { width: 100%; max-height: 160px; object-fit: contain; border-radius: 10px; background: #0f172a; }
+.sumRows { display: flex; flex-direction: column; gap: 0; margin-bottom: 20px; }
+.sumRow { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; color: #475569; }
+.sumRow:last-child { border-bottom: none; }
+.sumTotal { padding-top: 16px; font-size: 16px; font-weight: 700; color: #0f172a; }
+.sumTotal b { color: #1a56db; }
+
+.securityBadges { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+.badge { font-size: 11px; color: #475569; background: #f1f5f9; padding: 4px 10px; border-radius: 100px; border: 1px solid #e2e8f0; }
+
+@media(max-width:900px) { .paymentGrid { grid-template-columns: 1fr; } }

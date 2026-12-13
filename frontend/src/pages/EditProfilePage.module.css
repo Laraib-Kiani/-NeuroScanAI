@@ -1,0 +1,143 @@
+.profilePage {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.profileForm {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Avatar banner ── */
+.avatarSection {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  background: linear-gradient(135deg, #1a56db, #3b82f6);
+  border-radius: 16px;
+  padding: 28px 32px;
+  color: white;
+}
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  border: 3px solid rgba(255,255,255,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 700;
+  font-family: 'Sora', sans-serif;
+  flex-shrink: 0;
+  color: white;
+}
+.avatarName  { font-size: 20px; font-weight: 700; font-family: 'Sora', sans-serif; margin-bottom: 4px; }
+.avatarRole  { font-size: 13px; opacity: 0.85; margin-bottom: 2px; }
+.avatarEmail { font-size: 13px; opacity: 0.75; }
+
+/* ── Section cards ── */
+.section {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.sectionTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+  font-family: 'Sora', sans-serif;
+}
+
+/* ── Form fields ── */
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: #1e293b;
+  background: #f8fafc;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #1a56db;
+  box-shadow: 0 0 0 3px rgba(26,86,219,0.1);
+  background: white;
+}
+.required { color: #ef4444; }
+.hint      { font-size: 12px; color: #94a3b8; }
+
+/* ── Read-only block ── */
+.readonlyGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.readonlyField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.readonlyField label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.readonlyValue {
+  font-size: 14px;
+  color: #1e293b;
+  font-weight: 500;
+  padding: 10px 14px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+}
+
+/* ── Action buttons ── */
+.actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding-bottom: 8px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .grid2         { grid-template-columns: 1fr; }
+  .readonlyGrid  { grid-template-columns: 1fr; }
+  .avatarSection { flex-direction: column; text-align: center; }
+  .section       { padding: 20px; }
+}

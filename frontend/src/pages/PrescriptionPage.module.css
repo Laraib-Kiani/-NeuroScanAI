@@ -1,0 +1,124 @@
+.rxPage {
+  max-width: 860px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+.rxHeader {
+  background: linear-gradient(135deg, #0f172a, #1a56db);
+  padding: 0;
+}
+.hospitalHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 32px;
+  color: white;
+}
+.hospitalLogo { font-size: 48px; }
+.hospitalHeader h1 { font-size: 20px; color: white; margin-bottom: 4px; }
+.hospitalHeader p { font-size: 13px; color: rgba(255,255,255,0.7); }
+.hospitalHeader > div:nth-child(2) { flex: 1; }
+.rxDate { font-size: 13px; color: rgba(255,255,255,0.8); text-align: right; }
+
+.rxBody { padding: 32px; }
+
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.infoSection {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid #e2e8f0;
+}
+.infoSection h4 { font-size: 11px; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 10px; }
+.infoSection p { font-size: 13px; color: #64748b; margin-bottom: 3px; }
+.doctorName, .patientName { font-size: 16px !important; font-weight: 700 !important; color: #0f172a !important; margin-bottom: 6px !important; }
+
+.diagnosisBox {
+  background: #fef9c3;
+  border: 1px solid #fde047;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 24px;
+}
+.diagnosisBox h4 { font-size: 13px; font-weight: 700; color: #854d0e; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+.diagnosisBox p { font-size: 14px; color: #713f12; line-height: 1.7; }
+
+.medsSection { margin-bottom: 24px; }
+.medsSection h4 { font-size: 15px; color: #0f172a; margin-bottom: 14px; }
+.medsTable { border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.medsHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1fr;
+  background: #f1f5f9;
+  padding: 10px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.medRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1fr;
+  padding: 14px 16px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 14px;
+  color: #475569;
+  align-items: center;
+}
+.medRow:hover { background: #f8fafc; }
+.medName { font-weight: 600; color: #0f172a; }
+
+.instructions {
+  background: #f0f4ff;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-top: 12px;
+}
+.instructions h5 { font-size: 12px; font-weight: 700; color: #1a56db; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+.instructions p { font-size: 13px; color: #475569; margin-bottom: 4px; }
+
+.uploadedRx { margin-bottom: 24px; }
+.uploadedRx h4 { font-size: 15px; color: #0f172a; margin-bottom: 14px; }
+.rxImage { width: 100%; border-radius: 12px; border: 1px solid #e2e8f0; }
+
+.notesBox {
+  background: #f8fafc;
+  border-left: 4px solid #1a56db;
+  border-radius: 0 12px 12px 0;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+}
+.notesBox h4 { font-size: 13px; font-weight: 700; color: #1a56db; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
+.notesBox p { font-size: 14px; color: #475569; line-height: 1.7; }
+
+.followUp {
+  font-size: 14px;
+  color: #475569;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-radius: 10px;
+  padding: 12px 18px;
+  margin-bottom: 24px;
+}
+
+.rxActions {
+  display: flex;
+  gap: 12px;
+  padding: 24px 32px;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+@media (max-width: 768px) {
+  .twoCol { grid-template-columns: 1fr; }
+  .medsHeader, .medRow { grid-template-columns: 2fr 1fr; }
+  .medsHeader span:nth-child(n+3), .medRow span:nth-child(n+3) { display: none; }
+  .rxBody { padding: 20px; }
+  .rxActions { padding: 20px; }
+}

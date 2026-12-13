@@ -1,0 +1,36 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f0f4f8;
+}
+.main {
+  flex: 1;
+  margin-left: 260px;
+  min-height: 100vh;
+  transition: margin-left 0.3s ease;
+}
+.pageHeader {
+  background: white;
+  padding: 24px 32px;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky; top: 0; z-index: 30;
+}
+.pageTitle {
+  font-size: 22px;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+.pageSubtitle {
+  font-size: 14px;
+  color: #64748b;
+}
+.content {
+  padding: 32px;
+  animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 768px) {
+  .main { margin-left: 72px; }
+  .content { padding: 16px; }
+}
